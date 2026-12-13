@@ -1,5 +1,5 @@
 aconfig_values {
-    name: "aconfig-values-cipher-android.os.multisensory-all",
+    name: "aconfig-values-lineage-cp4a-android.os.multisensory-all",
     package: "android.os.multisensory",
     srcs: [
         "*_flag_values.textproto",
